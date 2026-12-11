@@ -1,0 +1,8 @@
+{
+  "name": "needs-you",
+  "version": "0.1.0",
+  "description": "Keeps a chat marked unread while it still waits on you, with a 24h or until-next-message snooze.",
+  "author": { "name": "binn" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
